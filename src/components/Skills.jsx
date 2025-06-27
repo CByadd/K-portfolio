@@ -113,7 +113,7 @@ const Skills = () => {
 
           {/* Technical Skills */}
           <div ref={skillsRef} className="space-y-4 sm:space-y-6">
-            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4 sm:mb-6 text-center lg:text-left">***</h3>
+            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4 sm:mb-6 text-center lg:text-left"></h3>
             {techSkills.map((skill, index) => (
               <div key={skill.name} className="space-y-2">
                 <div className="flex justify-between items-center">
@@ -133,7 +133,7 @@ const Skills = () => {
 
         {/* Tools & Technologies */}
         <div>
-          <h3 className="text-xl sm:text-2xl font-bold text-white mb-6 sm:mb-8 text-center">Tools & Technologies</h3>
+          <h3 className="text-xl sm:text-2xl font-bold text-white mb-6 sm:mb-8 text-center"></h3>
           <div ref={toolsRef} className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-6">
             {tools.map((tool, index) => (
               <div 

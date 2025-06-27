@@ -72,14 +72,14 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email',
-      value: 'karthick@example.com',
-      link: 'mailto:karthick@example.com'
+      value: 'karthickg0806@gmail.com',
+      link: 'mailto:karthickg0806@gmail.com'
     },
     {
       icon: Phone,
       title: 'Phone',
-      value: '+1 (555) 123-4567',
-      link: 'tel:+15551234567'
+      value: '+919514887848',
+      link: 'tel:+919514887848'
     },
     {
       icon: MapPin,

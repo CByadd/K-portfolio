@@ -30,53 +30,53 @@ const Projects = () => {
 
   const projects = [
     {
-      title: 'FinTech UI Dashboard',
-      description: 'A comprehensive financial dashboard with real-time analytics, transaction management, and investment tracking. Built with React and modern UI principles.',
-      image: 'https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800',
+      title: 'FXDX 2.0 14 Dashboard',
+      description: 'A clean and modern dashboard interface designed for data visualization and user analytics. FXDX 2.0 includes multiple modules like overview stats, user control, reports, and real-time updates for enhanced productivity and decision-making. ',
+      image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043172/k%3Dportfolio/Screenshot_2025-06-27_220758_jhvvbe.png',
       tags: ['React', 'TypeScript', 'Chart.js', 'Tailwind CSS'],
       liveUrl: '#',
       githubUrl: '#'
     },
     {
-      title: 'Mobile Banking App',
-      description: 'Intuitive mobile banking application with biometric authentication, quick transfers, and expense tracking. Designed for optimal user experience.',
-      image: 'https://images.pexels.com/photos/4386321/pexels-photo-4386321.jpeg?auto=compress&cs=tinysrgb&w=800',
+      title: 'NEWS App',
+      description: 'A sleek and modern news app designed to deliver real-time, personalized news updates across various categories like tech. sports, world affairs, and entertainmant. Focused on Clean UI smooth user flow',
+      image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043172/k%3Dportfolio/Screenshot_2025-06-27_220811_rveycg.png',
       tags: ['React Native', 'Node.js', 'MongoDB', 'Figma'],
       liveUrl: '#',
       githubUrl: '#'
     },
-    // {
-    //   title: 'VR Content Platform',
-    //   description: 'Virtual reality content management platform with immersive experiences, user analytics, and content distribution system.',
-    //   image: 'https://images.pexels.com/photos/8566473/pexels-photo-8566473.jpeg?auto=compress&cs=tinysrgb&w=800',
-    //   tags: ['Unity', 'C#', 'WebXR', 'Three.js'],
-    //   liveUrl: '#',
-    //   githubUrl: '#'
-    // },
     {
-      title: 'E-commerce Website',
-      description: 'Modern e-commerce platform with advanced filtering, payment integration, and inventory management. Optimized for performance and SEO.',
-      image: 'https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=800',
+      title: 'Vijo’s Creation E-Commerce Website',
+      description: 'Handcrafted jewelry brand website designed with focus on natural stone product display, responsive layout.',
+      image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043171/k%3Dportfolio/Screenshot_2025-06-27_220702_hpes4z.png',
+      tags: ['Unity', 'C#', 'WebXR', 'Three.js'],
+      liveUrl: '#',
+      githubUrl: '#'
+    },
+    {
+      title: 'E-commerce Website for Beauty Products',
+      description: 'Premium e-commerce platform with immersive product browsing experience and streamlined checkout process.',
+      image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043171/k%3Dportfolio/Screenshot_2025-06-27_220745_v47agl.png',
       tags: ['Next.js', 'Stripe', 'PostgreSQL', 'Vercel'],
       liveUrl: '#',
       githubUrl: '#'
     },
     {
-      title: 'Food Delivery App',
-      description: 'Complete food delivery solution with real-time tracking, restaurant management, and seamless ordering experience.',
-      image: 'https://images.pexels.com/photos/4393021/pexels-photo-4393021.jpeg?auto=compress&cs=tinysrgb&w=800',
+      title: 'SteeGo - Food Delivery App UI',
+      description: ' A vibrant and user-friendly food delivery app crafted to simplify food ordering and discover: SteeGo focuses on fast navigation, s¢ checkout, and visually rich menu listit engaging user experience.',
+      image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043171/k%3Dportfolio/Screenshot_2025-06-27_220732_mdbb0n.png',
       tags: ['Flutter', 'Firebase', 'Google Maps', 'Payment Gateway'],
       liveUrl: '#',
       githubUrl: '#'
     },
-    // {
-    //   title: 'Smart Home Robot',
-    //   description: 'Autonomous home assistant robot with AI-powered voice recognition, navigation system, and IoT device integration.',
-    //   image: 'https://images.pexels.com/photos/8566526/pexels-photo-8566526.jpeg?auto=compress&cs=tinysrgb&w=800',
-    //   tags: ['Python', 'ROS', 'TensorFlow', 'Raspberry Pi'],
-    //   liveUrl: '#',
-    //   githubUrl: '#'
-    // }
+    {
+      title: 'Line Follower Robot',
+      description: 'A simple yet efficient autonomous robot designed to follow a predefined path using IR sensor input and motor control logic. Built for educational and prototype-level robotics applications.',
+      image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043172/k%3Dportfolio/Screenshot_2025-06-27_220716_wxvpga.png',
+      tags: ['Python', 'ROS', 'TensorFlow', 'Raspberry Pi'],
+      liveUrl: '#',
+      githubUrl: '#'
+    }
   ]
 
   return (

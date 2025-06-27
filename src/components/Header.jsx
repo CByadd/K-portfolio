@@ -69,9 +69,9 @@ const Header = () => {
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-purple-500 transition-all duration-300 group-hover:w-full"></span>
               </a>
             ))}
-            <button className="bg-purple-600 hover:bg-purple-700 text-white px-4 lg:px-6 py-2 rounded-full transition-all duration-300 hover:scale-105 text-sm lg:text-base">
+            {/* <button className="bg-purple-600 hover:bg-purple-700 text-white px-4 lg:px-6 py-2 rounded-full transition-all duration-300 hover:scale-105 text-sm lg:text-base">
               Hire Me
-            </button>
+            </button> */}
           </div>
 
           {/* Mobile Menu Button */}

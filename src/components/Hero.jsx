@@ -96,12 +96,17 @@ const Hero = () => {
             </div>
 
             <div ref={buttonsRef} className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start">
-              {/* <button className="bg-purple-600 hover:bg-purple-700 text-white px-6 sm:px-8 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-purple-500/25 text-sm sm:text-base">
-                Download CV
-              </button>
-              <button className="border border-gray-600 hover:border-purple-500 text-white px-6 sm:px-8 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:bg-purple-500/10 text-sm sm:text-base">
-                View Work
-              </button> */}
+        
+
+       <a
+  href="/KARTHIK.pdf"
+  download
+  target="_blank"
+  rel="noopener noreferrer"
+  className="bg-purple-600 hover:bg-purple-700 text-white px-6 sm:px-8 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-purple-500/25 text-sm sm:text-base"
+>
+          Download Resume
+       </a>
             </div>
           </div>
 

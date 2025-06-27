@@ -57,7 +57,7 @@ const About = () => {
             <div className="relative">
               <div className="w-64 h-80 sm:w-72 sm:h-88 md:w-80 md:h-96 rounded-2xl overflow-hidden border border-gray-700 shadow-2xl">
                 <img 
-                  src="/src/assets/aaaaaaaa.png" 
+                  src="https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043234/k%3Dportfolio/1000306808_m6upjg.jpg" 
                   alt="About Karthick" 
                   className="w-full h-full object-cover"
                 />
@@ -99,10 +99,10 @@ const About = () => {
               <div>
                 <h4 className="text-purple-500 font-semibold mb-2 text-sm sm:text-base">Engineering</h4>
                 <ul className="text-gray-300 space-y-1 text-sm">
-                  <li>• Robotics Development</li>
-                  <li>• AI Integration</li>
-                  <li>• IoT Solutions</li>
-                  <li>• System Architecture</li>
+                  <li>• Kinematics and Dynamics</li>
+                  <li>• Sensors and Actuators</li>
+                  <li>• Soft Skills & domain Expertise</li>
+                  <li>• Simulation & Analysis</li>
                 </ul>
               </div>
             </div>
@@ -118,19 +118,19 @@ const About = () => {
         {/* Stats */}
         <div ref={statsRef} className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 mt-12 sm:mt-16 lg:mt-20">
           <div className="text-center">
-            <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-purple-500 mb-2">50+</div>
+            <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-purple-500 mb-2">10+</div>
             <div className="text-gray-400 text-xs sm:text-sm">Projects Completed</div>
           </div>
           <div className="text-center">
-            <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-purple-500 mb-2">5+</div>
+            <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-purple-500 mb-2">2+</div>
             <div className="text-gray-400 text-xs sm:text-sm">Years Experience</div>
           </div>
           <div className="text-center">
-            <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-purple-500 mb-2">30+</div>
+            <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-purple-500 mb-2">7+</div>
             <div className="text-gray-400 text-xs sm:text-sm">Happy Clients</div>
           </div>
           <div className="text-center">
-            <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-purple-500 mb-2">15+</div>
+            <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-purple-500 mb-2">11+</div>
             <div className="text-gray-400 text-xs sm:text-sm">Awards Won</div>
           </div>
         </div>

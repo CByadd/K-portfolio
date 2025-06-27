@@ -23,10 +23,9 @@ const Footer = () => {
   }, [])
 
   const socialLinks = [
-    { icon: Github, href: '#', label: 'GitHub' },
-    { icon: Linkedin, href: '#', label: 'LinkedIn' },
-    { icon: Twitter, href: '#', label: 'Twitter' },
-    { icon: Mail, href: '#', label: 'Email' }
+    { icon: Github, href: 'https://github.com/Karthick080', label: 'GitHub' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/karthick-g-300460276?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app', label: 'LinkedIn' },
+    { icon: Mail, href: 'karthickg0806@gmail.com', label: 'Email' }
   ]
 
   const quickLinks = [
@@ -86,8 +85,8 @@ const Footer = () => {
           <div className="space-y-3 sm:space-y-4 text-center md:text-left">
             <h3 className="text-white font-semibold text-base sm:text-lg">Get In Touch</h3>
             <div className="space-y-1 sm:space-y-2 text-gray-400 text-sm sm:text-base">
-              <p>karthick@example.com</p>
-              <p>+1 (555) 123-4567</p>
+              <p>karthickg0806@gmail.com</p>
+              <p>+919514887848</p>
               <p>Salem,Tamil Nadu,India</p>
             </div>
             <div className="bg-gray-800/50 border border-gray-700 rounded-lg p-3 sm:p-4">
