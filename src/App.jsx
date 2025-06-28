@@ -47,7 +47,7 @@ function App() {
       {/* Page Loader */}
       <div className="page-loader fixed inset-0 bg-black z-50 flex items-center justify-center">
         <div className="text-white text-2xl font-bold">
-          <span className="text-purple-500">Karthick</span>
+          <span className="text-purple-500">Welcome to our Portfolio</span>
         </div>
       </div>
 

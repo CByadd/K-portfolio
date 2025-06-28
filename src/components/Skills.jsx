@@ -1,5 +1,24 @@
 import { useEffect, useRef } from 'react'
-import { Palette, Code, Cpu, Smartphone, Globe, Database } from 'lucide-react'
+import {
+  SiFigma,
+  SiAdobephotoshop,
+  SiCanva,
+  SiGit,
+  SiGithub,
+  SiAdobeillustrator,
+  SiPython,
+  SiHtml5,
+  SiArduino
+} from 'react-icons/si';
+
+import {
+  TerminalSquare, // for VS Code
+  Cpu,            // for MATLAB, Simulink, SolidWorks
+  Scissors,       // for Capcut
+  Film            // for DaVinci Resolve
+} from 'lucide-react';
+
+
 import gsap from 'gsap'
 
 const Skills = () => {
@@ -69,15 +88,39 @@ const Skills = () => {
     // { name: 'Machine Learning', percentage: 85 },
     // { name: 'IoT Development', percentage: 82 }
   ]
+const Roboticsskills = [
+  { name: 'Robot Kinematics & Dynamics', percentage: 90 },
+  { name: 'Simulation using MATLAB / Simulink', percentage: 85 },
+  { name: '3D CAD Design (Fusion 360 / SolidWorks)', percentage: 88 },
+  { name: 'Embedded Systems (Arduino / Raspberry Pi)', percentage: 92 },
+  { name: 'Sensor Integration & Instrumentation', percentage: 87 },
+  { name: 'Motion Planning & Control', percentage: 89 },
+  { name: 'Python for Robotics & Automation', percentage: 91 },
+  { name: 'ROS (Robot Operating System)', percentage: 86 }
+]
 
-  const tools = [
-    // { icon: Palette, name: 'Figma', category: 'Design' },
-    // { icon: Code, name: 'VS Code', category: 'Development' },
-    // { icon: Cpu, name: 'Arduino', category: 'Hardware' },
-    // { icon: Smartphone, name: 'React Native', category: 'Mobile' },
-    // { icon: Globe, name: 'Web Technologies', category: 'Frontend' },
-    // { icon: Database, name: 'Databases', category: 'Backend' }
-  ]
+
+
+const tools = [
+  { icon: SiFigma, name: 'Figma', category: 'Design' },
+  { icon: SiAdobephotoshop, name: 'Adobe Photoshop', category: 'Design' },
+  { icon: SiCanva, name: 'Canva', category: 'Design' },
+  { icon: TerminalSquare, name: 'Visual Studio Code', category: 'Development' },
+  { icon: SiGit, name: 'Git', category: 'Version Control' },
+  { icon: SiGithub, name: 'GitHub', category: 'Version Control' },
+  { icon: Cpu, name: 'MATLAB', category: 'Simulation' },
+  { icon: Cpu, name: 'Simulink', category: 'Simulation' },
+  { icon: Cpu, name: 'SolidWorks', category: 'CAD Design' },
+  { icon: SiAdobeillustrator, name: 'Adobe Illustrator', category: 'Design' },
+  { icon: SiPython, name: 'Python', category: 'Programming' },
+  { icon: SiHtml5, name: 'HTML', category: 'Web' },
+  { icon: SiArduino, name: 'Arduino', category: 'Hardware' },
+  { icon: Scissors, name: 'Capcut', category: 'Video Editing' },
+  { icon: Film, name: 'DaVinci Resolve', category: 'Video Editing' }
+];
+
+
+
 
   return (
     <section id="skills" ref={sectionRef} className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-gray-900 to-black">
@@ -115,6 +158,23 @@ const Skills = () => {
           <div ref={skillsRef} className="space-y-4 sm:space-y-6">
             <h3 className="text-xl sm:text-2xl font-bold text-white mb-4 sm:mb-6 text-center lg:text-left"></h3>
             {techSkills.map((skill, index) => (
+              <div key={skill.name} className="space-y-2">
+                <div className="flex justify-between items-center">
+                  <span className="text-gray-300 font-medium text-sm sm:text-base">{skill.name}</span>
+                  <span className="text-purple-500 font-bold text-sm sm:text-base">{skill.percentage}%</span>
+                </div>
+                <div className="w-full bg-gray-800 rounded-full h-2">
+                  <div 
+                    className="skill-bar bg-gradient-to-r from-blue-600 to-purple-500 h-2 rounded-full"
+                    data-percentage={skill.percentage}
+                  ></div>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div ref={skillsRef} className="space-y-4 sm:space-y-6">
+            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4 sm:mb-6 text-center lg:text-left"> Robotics Skills</h3>
+            {Roboticsskills.map((skill, index) => (
               <div key={skill.name} className="space-y-2">
                 <div className="flex justify-between items-center">
                   <span className="text-gray-300 font-medium text-sm sm:text-base">{skill.name}</span>
