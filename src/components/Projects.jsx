@@ -34,7 +34,7 @@ const Projects = () => {
       description: 'A clean and modern dashboard interface designed for data visualization and user analytics. FXDX 2.0 includes multiple modules like overview stats, user control, reports, and real-time updates for enhanced productivity and decision-making. ',
       image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043172/k%3Dportfolio/Screenshot_2025-06-27_220758_jhvvbe.png',
       tags: ['React', 'TypeScript', 'Chart.js', 'Tailwind CSS'],
-      liveUrl: '#',
+      liveUrl: 'https://www.figma.com/design/beTDAs14qwly6HN7Nj9vsn/FXDX-2.0-14?node-id=1-1192&t=bTtbwIWOaKjxhnS3-1',
       githubUrl: '#'
     },
     {
@@ -42,7 +42,7 @@ const Projects = () => {
       description: 'A sleek and modern news app designed to deliver real-time, personalized news updates across various categories like tech. sports, world affairs, and entertainmant. Focused on Clean UI smooth user flow',
       image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043172/k%3Dportfolio/Screenshot_2025-06-27_220811_rveycg.png',
       tags: ['React Native', 'Node.js', 'MongoDB', 'Figma'],
-      liveUrl: '#',
+      liveUrl: 'https://www.figma.com/design/Pqfl5mTXnT4FllnqV7nPL1/NEWS-UI-DESING?node-id=0-1&t=ybjvZ4a7WC6Auak9-1',
       githubUrl: '#'
     },
     {
@@ -58,7 +58,7 @@ const Projects = () => {
       description: 'Premium e-commerce platform with immersive product browsing experience and streamlined checkout process.',
       image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043171/k%3Dportfolio/Screenshot_2025-06-27_220745_v47agl.png',
       tags: ['Next.js', 'Stripe', 'PostgreSQL', 'Vercel'],
-      liveUrl: '#',
+      liveUrl: 'https://www.figma.com/design/WZMC8CHuL4fYZ6Q7OGpojW/Vijo%E2%80%99s-Creation-E-Commerce-Website?node-id=2-1196&t=KzuRMgyKDrDWS3jI-1',
       githubUrl: '#'
     },
     {
@@ -66,7 +66,7 @@ const Projects = () => {
       description: ' A vibrant and user-friendly food delivery app crafted to simplify food ordering and discover: SteeGo focuses on fast navigation, s¢ checkout, and visually rich menu listit engaging user experience.',
       image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043171/k%3Dportfolio/Screenshot_2025-06-27_220732_mdbb0n.png',
       tags: ['Flutter', 'Firebase', 'Google Maps', 'Payment Gateway'],
-      liveUrl: '#',
+      liveUrl: 'https://www.figma.com/design/KgE8Ld6oJEj6iy8H8r8yNn/SteeGo-%E2%80%93-Food-Delivery-App-Ui?node-id=0-1&t=aMdPFL8goAsCEXN1-1',
       githubUrl: '#'
     },
     {
@@ -74,7 +74,7 @@ const Projects = () => {
       description: 'A simple yet efficient autonomous robot designed to follow a predefined path using IR sensor input and motor control logic. Built for educational and prototype-level robotics applications.',
       image: 'https://res.cloudinary.com/dvmuf6jfj/image/upload/v1751043172/k%3Dportfolio/Screenshot_2025-06-27_220716_wxvpga.png',
       tags: ['Python', 'ROS', 'TensorFlow', 'Raspberry Pi'],
-      liveUrl: '#',
+      liveUrl: 'https://www.linkedin.com/posts/karthick-g-300460276_robotics-automation-engineering-activity-7292585701475237888-viWs?utm_source=social_share_video_v2&utm_medium=android_app&rcm=ACoAAENXt7AB-9eiNULtsunDTXcvJ-4HemifYuA&utm_campaign=whatsapp',
       githubUrl: '#'
     }
   ]
@@ -111,12 +111,12 @@ const Projects = () => {
                   >
                     <ExternalLink size={16} className="sm:w-5 sm:h-5" />
                   </a>
-                  <a 
+                  {/* <a 
                     href={project.githubUrl}
                     className="bg-gray-800 hover:bg-gray-700 text-white p-2 sm:p-3 rounded-full transition-all duration-300 hover:scale-110"
                   >
                     <Github size={16} className="sm:w-5 sm:h-5" />
-                  </a>
+                  </a> */}
                 </div>
               </div>
 
