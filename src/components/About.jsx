@@ -75,7 +75,7 @@ const About = () => {
             </h3>
             
             <p className="text-gray-300 leading-relaxed text-sm sm:text-base">
-              I'm a passionate designer and engineer with over 5 years of experience in creating 
+              I'm a passionate designer and engineer with over 1 years of experience in creating 
               digital experiences and robotic solutions. My journey began with a fascination for 
               how technology can solve real-world problems and enhance human experiences.
             </p>
